@@ -1,0 +1,50 @@
+# WordPress Plugins
+
+
+## WP Super Cache
+
+"A very fast caching engine for WordPress that produces static html files."
+
+https://wordpress.org/plugins/wp-super-cache/
+
+
+## Google Analytics by MonsterInsights
+
+"Connect Google Analytics with WordPress by adding your Google Analytics tracking code. Get the stats that matter."
+
+https://wordpress.org/plugins/google-analytics-for-wordpress/
+
+
+## amr ical events lists
+
+"Event Calendar or Agenda list, combine multiple ics files, handles recurring events. Very customisable."
+
+https://wordpress.org/plugins/amr-ical-events-list/
+
+
+## Contact Form 7
+
+"Just another contact form plugin. Simple but flexible."
+
+https://wordpress.org/plugins/contact-form-7/
+
+
+## Really Simple CAPTCHA
+
+"Really Simple CAPTCHA is a CAPTCHA module intended to be called from other plugins. It is originally created for my Contact Form 7 plugin."
+
+https://wordpress.org/plugins/really-simple-captcha/
+
+
+## Easy Google Fonts
+
+"Adds google fonts to any theme without coding and integrates with the WordPress Customizer automatically for a realtime live preview."
+
+https://wordpress.org/plugins/easy-google-fonts/
+
+
+## qTranslate X
+
+"Adds a user-friendly multilingual dynamic content management."
+
+https://wordpress.org/plugins/qtranslate-x/
