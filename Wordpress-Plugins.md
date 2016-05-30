@@ -1,5 +1,7 @@
 # WordPress Plugins
 
+This pages list well-maintained plugins for WordPress.
+
 
 ## WP Super Cache
 
