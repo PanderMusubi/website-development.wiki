@@ -24,6 +24,13 @@ https://google.com/fonts
 http://www.colourco.de/
 
 
+## Color Thief
+
+"Grab the color palette from an image."
+
+http://lokeshdhakar.com/projects/color-thief
+
+
 ## Material Palette
 
 "Material Design Color Palette Generator"
