@@ -82,6 +82,13 @@ http://browsershots.org
 https://digitoegankelijk.nl
 
 
+## Drempelsvrij
+
+"Het Waarmerk drempelvrij.nl is het Nederlandse kwaliteitsmerk voor toegankelijke websites. Als een website toegankelijk is, kan deze door alle bezoekers goed worden gebruikt. Ook is de website dan beter vindbaar in zoekmachines."
+
+http://www.drempelvrij.nl/
+
+
 ## PHPLint 2 on-line
 
 "PHPLint on-line displays an updated report about the target PHP source file; errors and warnings are summarized with colored lines near the scroll bar."
