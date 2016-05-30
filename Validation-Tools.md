@@ -89,6 +89,13 @@ https://digitoegankelijk.nl
 http://www.drempelvrij.nl/
 
 
+## Stichting Accessibility
+
+"Stichting Accessibility inspecteerd WCAG en Webrichtlijnen voor het Waarmerk drempelvrij.nl"
+
+https://accessibility.nl
+
+
 ## PHPLint 2 on-line
 
 "PHPLint on-line displays an updated report about the target PHP source file; errors and warnings are summarized with colored lines near the scroll bar."
