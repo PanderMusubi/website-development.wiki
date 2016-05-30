@@ -15,3 +15,17 @@ http://favicomatic.com
 "A web with web fonts is more beautiful, readable, accessible and open. Google Fonts makes it quick and easy for everyone to use web fonts, including professional designers and developers. We believe that everyone should be able to bring quality typography to their web pages and applications."
 
 https://google.com/fonts
+
+
+## HTTrack
+
+" HTTrack is a free (GPL, libre/free software) and easy-to-use offline browser utility. It allows you to download a World Wide Web site from the Internet to a local directory, building recursively all directories, getting HTML, images, and other files from the server to your computer. HTTrack arranges the original site's relative link-structure. Simply open a page of the "mirrored" website in your browser, and you can browse the site from link to link, as if you were viewing it online. HTTrack can also update an existing mirrored site, and resume interrupted downloads. HTTrack is fully configurable, and has an integrated help system."
+
+http://httrack.com
+
+
+## QR Code Generator
+
+"QR Code Generator from the ZXing Project"
+
+https://zxing.appspot.com/generator
