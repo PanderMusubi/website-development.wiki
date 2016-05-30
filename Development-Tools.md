@@ -29,3 +29,10 @@ http://httrack.com
 "QR Code Generator from the ZXing Project"
 
 https://zxing.appspot.com/generator
+
+
+## ZXing Decoder Online
+
+"Decode a 1D or 2D barcode from an image on the web."
+
+http://zxing.org/w/decode.jspx
