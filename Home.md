@@ -1,5 +1,6 @@
 Welcome to the website-development wiki!
 
 * [[Validation Tools]]
-* [WordPress Installation]
-* [Wordpress Plugins]
+* [[WordPress Installation]]
+* [[WordPress Configuration]]
+* [[Wordpress Plugins]]
