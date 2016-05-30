@@ -50,3 +50,10 @@ https://wordpress.org/plugins/easy-google-fonts/
 "Adds a user-friendly multilingual dynamic content management."
 
 https://wordpress.org/plugins/qtranslate-x/
+
+
+## Easy Random Quotes
+
+"Insert quotes and pull them randomly into your pages and posts (via shortcodes) or your template (via template tags)."
+
+https://wordpress.org/plugins/easy-random-quotes/
