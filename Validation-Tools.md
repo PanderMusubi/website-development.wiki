@@ -75,6 +75,13 @@ http://checkers.eiii.eu/en/pagecheck2.0
 http://browsershots.org
 
 
+## DigiToegankelijk
+
+"DigiToegankelijk: jouw informatie toegankelijk voor iedereen. DigiToegankelijk.nl is de centrale plek voor informatie over digitale toegankelijkheid. Op deze website vind je uitleg over de toegankelijkheidseisen en informatie om als organisatie zelf met toegankelijkheid aan de slag te gaan."
+
+https://digitoegankelijk.nl
+
+
 ## PHPLint 2 on-line
 
 "PHPLint on-line displays an updated report about the target PHP source file; errors and warnings are summarized with colored lines near the scroll bar."
