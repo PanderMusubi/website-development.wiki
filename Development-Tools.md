@@ -3,6 +3,13 @@
 TODO
 
 
+## favicon-cheat-sheet
+
+"A painfully obsessive cheat sheet to favicon sizes/types."
+
+https://github.com/audreyr/favicon-cheat-sheet
+
+
 ## Favic-O-Matic
 
 "The ultimte favicon generator. Favic-o-Matic generates favicons, both .ico & .png (even transparent ones!), and the HTML code needed to make your website look awesome on every browser and every device."
