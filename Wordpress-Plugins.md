@@ -17,6 +17,13 @@ https://wordpress.org/plugins/wp-super-cache/
 https://wordpress.org/plugins/google-analytics-for-wordpress/
 
 
+## Twitter
+
+"Official Twitter, Vine, and Periscope plugin for WordPress"
+
+https://wordpress.org/plugins/twitter/
+
+
 ## amr ical events lists
 
 "Event Calendar or Agenda list, combine multiple ics files, handles recurring events. Very customisable."
