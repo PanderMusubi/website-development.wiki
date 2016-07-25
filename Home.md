@@ -6,4 +6,4 @@ Welcome to the website-development wiki!
 * [[Social Media]]
 * [[WordPress Installation]]
 * [[WordPress Configuration]]
-* [[Wordpress Plugins]]
+* [[WordPress Plugins]]
