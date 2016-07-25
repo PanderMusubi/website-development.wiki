@@ -64,3 +64,10 @@ https://wordpress.org/plugins/qtranslate-x/
 "Insert quotes and pull them randomly into your pages and posts (via shortcodes) or your template (via template tags)."
 
 https://wordpress.org/plugins/easy-random-quotes/
+
+
+## Redirection
+
+"Redirection is a WordPress plugin to manage 301 redirections and keep track of 404 errors without requiring knowledge of Apache .htaccess files."
+
+https://wordpress.org/plugins/redirection/
