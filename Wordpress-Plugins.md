@@ -65,6 +65,12 @@ https://wordpress.org/plugins/qtranslate-x/
 
 https://wordpress.org/plugins/easy-random-quotes/
 
+Example usage:
+
+_Let each man exercise the art he knows._ — Aristophanes (450 – 388 BC) Greek comic dramatist in Athens, The Wasps, 422 BC
+
+````<em>The actual quote in a full sentence.</em> m-dash Name of the Person (year born n-dash year deceased) Nationality and occupation, source, year of publication````
+
 
 ## Redirection
 
